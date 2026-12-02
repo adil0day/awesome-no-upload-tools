@@ -64,6 +64,7 @@ Open source is marked 🟢. Works offline after the first load is marked ✈️.
 - [DuckDB Wasm shell](https://shell.duckdb.org) 🟢: the DuckDB analytics database in the browser. Query CSV and Parquet files with SQL.
 - [Cromagnon CSV Studio](https://cromagnon.app/studios/csv-studio) ✈️: profile columns, clean, deduplicate, split, merge, pivot and chart large CSV files.
 - [Cromagnon CSV splitter](https://cromagnon.app/tools/csv-splitter), [CSV to JSON](https://cromagnon.app/tools/csv-to-json) and [JSON to CSV](https://cromagnon.app/tools/json-to-csv): quick single-job converters.
+- [CSV Encoding Fixer](https://ebhow9986-ctrl.github.io/csv-fixer/): converts CSV files in Shift_JIS, GBK/GB18030, Windows-1252 or mixed encodings to UTF-8, merges files with the same headers, can save as .xlsx with leading-zero columns kept as text, and turns pasted JSON or HTML tables into CSV. No feature sends your data to a server.
 
 ## File conversion
 
