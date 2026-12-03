@@ -64,6 +64,7 @@ Open source is marked 🟢. Works offline after the first load is marked ✈️.
 - [DuckDB Wasm shell](https://shell.duckdb.org) 🟢: the DuckDB analytics database in the browser. Query CSV and Parquet files with SQL.
 - [Cromagnon CSV Studio](https://cromagnon.app/studios/csv-studio) ✈️: profile columns, clean, deduplicate, split, merge, pivot and chart large CSV files.
 - [Cromagnon CSV splitter](https://cromagnon.app/tools/csv-splitter), [CSV to JSON](https://cromagnon.app/tools/csv-to-json) and [JSON to CSV](https://cromagnon.app/tools/json-to-csv): quick single-job converters.
+- [Supplier case rounding](https://kit.chcbz.net/tools/supplier-case-order/) ✈️: round required units to whole supplier cases and export a review CSV with case sizes and surplus, entirely in the browser.
 
 ## File conversion
 
