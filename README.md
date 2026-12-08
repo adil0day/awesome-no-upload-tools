@@ -99,6 +99,7 @@ Open source is marked 🟢. Works offline after the first load is marked ✈️.
 ## Business
 
 - [Cromagnon Invoice Studio](https://cromagnon.app/studios/invoice-studio) ✈️: invoices, quotes and receipts in any currency, exported to PDF and kept in your browser.
+- [FacturXDesk](https://facturxdesk.com/fr/factur-x-vers-excel-fec): inspect, validate (EN 16931 / BR-FR), and batch-export Factur-X, ZUGFeRD, and XRechnung invoices to Excel or French FEC accounting format in the browser without signup. Optional Pro account and email support use a server.
 
 ## SEO and web
 
