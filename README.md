@@ -49,6 +49,7 @@ Open source is marked 🟢. Works offline after the first load is marked ✈️.
 - [Cromagnon Image Studio](https://cromagnon.app/studios/image-studio) ✈️: light, colour, curves and HSL, crop, resize, compress and convert to WEBP or AVIF, with batch export. Masks and background removal run on the device.
 - [Cromagnon image compressor](https://cromagnon.app/tools/image-compressor), [converter](https://cromagnon.app/tools/image-converter) and [favicon generator](https://cromagnon.app/tools/favicon-generator): single-job image tools.
 - [Quick Image Kit](https://quickimagekit.com): compress toward a target KB size, resize, convert, crop and generate favicons in the browser; its privacy policy says image files are not uploaded to an application server.
+- [SnapShrink](https://snapshrink-tools.pages.dev) ✈️: 216 free browser-only image tools for compressing to a target KB size, converting between WebP, JPEG, PNG, AVIF and ICO, resizing, cropping, padding, watermarking, viewing and removing EXIF/GPS, and making 300 DPI passport, visa and print-sheet photos. Its privacy page says images are processed locally in the browser and never uploaded. The page loads Google AdSense ad code for ads; no file data is sent to a server.
 
 ## Documents, spreadsheets and slides
 
