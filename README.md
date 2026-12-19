@@ -95,6 +95,7 @@ Open source is marked 🟢. Works offline after the first load is marked ✈️.
 - [Cromagnon Study Studio](https://cromagnon.app/studios/study-studio) ✈️: flashcards with the FSRS memory model, eight study modes and Anki and Quizlet import. Decks stay in your browser unless you sign in to sync.
 - [Cromagnon Citation Studio](https://cromagnon.app/studios/citation-studio): references in 18 styles, including APA, MLA, Chicago, Harvard and IEEE. Looking up a DOI or ISBN contacts public catalogues; your reference list stays in your browser.
 - [Cromagnon Math Studio](https://cromagnon.app/studios/math-studio) ✈️: equations, calculus, statistics and graphs, with every step shown.
+- [BingoPrintKit](https://www.bingoprintkit.com/): generate custom printable bingo cards and export unwatermarked PDFs for classrooms and study review directly in the browser, with no account or file upload.
 
 ## Business
 
