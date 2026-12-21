@@ -64,6 +64,7 @@ Open source is marked 🟢. Works offline after the first load is marked ✈️.
 - [DuckDB Wasm shell](https://shell.duckdb.org) 🟢: the DuckDB analytics database in the browser. Query CSV and Parquet files with SQL.
 - [Cromagnon CSV Studio](https://cromagnon.app/studios/csv-studio) ✈️: profile columns, clean, deduplicate, split, merge, pivot and chart large CSV files.
 - [Cromagnon CSV splitter](https://cromagnon.app/tools/csv-splitter), [CSV to JSON](https://cromagnon.app/tools/csv-to-json) and [JSON to CSV](https://cromagnon.app/tools/json-to-csv): quick single-job converters.
+- [ShopDataFix](https://shopdatafix.com/shopify-csv-validator/): free Shopify product CSV validator that checks a product CSV for import issues and shows a line-by-line report in the browser; its privacy page says the spreadsheet is processed in the browser and not uploaded.
 
 ## File conversion
 
