@@ -67,6 +67,7 @@ Open source is marked 🟢. Works offline after the first load is marked ✈️.
 
 ## File conversion
 
+- [ToolsOnDevice](https://toolsondevice.com/): compress, convert and edit images, PDFs, video, audio and spreadsheets in the browser. AI and OCR tools download a model the first time; the files stay on the device.
 - [VERT](https://vert.sh) 🟢: converts images, audio and documents between hundreds of formats with WebAssembly, on your device. **Video is the exception:** the official site converts video on its server, unless you host VERT yourself. AGPL-3.0.
 
 ## Audio
