@@ -99,6 +99,7 @@ Open source is marked 🟢. Works offline after the first load is marked ✈️.
 ## Business
 
 - [Cromagnon Invoice Studio](https://cromagnon.app/studios/invoice-studio) ✈️: invoices, quotes and receipts in any currency, exported to PDF and kept in your browser.
+- [SEPADesk](https://sepadesk.com/en/pain-001-validator-strukturierte-adresse): inspect and validate SEPA ISO 20022 XML files (`camt.053`, `pain.001`, `pain.002`), auto-fix `<PstlAdr>` addresses and export CSV/DATEV in the browser; its privacy terms say files are processed only in browser memory. Optional account and billing pages use a server.
 
 ## SEO and web
 
