@@ -68,6 +68,7 @@ Open source is marked 🟢. Works offline after the first load is marked ✈️.
 ## File conversion
 
 - [VERT](https://vert.sh) 🟢: converts images, audio and documents between hundreds of formats with WebAssembly, on your device. **Video is the exception:** the official site converts video on its server, unless you host VERT yourself. AGPL-3.0.
+- [xmmtools](https://xmmtools.com/en/): browser tools for images, PDF, audio and archives. Files are processed in the browser; IP, WHOIS and translation lookups use a server.
 
 ## Audio
 
