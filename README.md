@@ -98,6 +98,7 @@ Open source is marked 🟢. Works offline after the first load is marked ✈️.
 
 ## Business
 
+- [cfdi-69b-local](https://tlonaiagent-maker.github.io/cfdi-69b-local/) ✈️: Mexican CFDI 3.3 and 4.0 XML to Excel converter and SAT 69-B blacklist checker. The free page handles up to 25 XMLs or 25 RFCs per batch. A paid Pro Offline version removes the limit.
 - [Cromagnon Invoice Studio](https://cromagnon.app/studios/invoice-studio) ✈️: invoices, quotes and receipts in any currency, exported to PDF and kept in your browser.
 
 ## SEO and web
