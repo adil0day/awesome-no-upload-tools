@@ -67,6 +67,7 @@ Open source is marked 🟢. Works offline after the first load is marked ✈️.
 
 ## File conversion
 
+- [BatchAce Batch Format Converter](https://batchace.com/tools/pdf-converter/): browser-based file conversion. Its privacy policy says source and output files are not uploaded to BatchAce; Cloudflare processes access data.
 - [VERT](https://vert.sh) 🟢: converts images, audio and documents between hundreds of formats with WebAssembly, on your device. **Video is the exception:** the official site converts video on its server, unless you host VERT yourself. AGPL-3.0.
 
 ## Audio
